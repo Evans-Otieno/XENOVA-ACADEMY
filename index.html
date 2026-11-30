@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Xenova Academy - Professional university-level online learning.">
+  <title>Xenova Academy | Nursing Department</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fc;
+      color: #17243c;
+      line-height: 1.6;
+    }
+    header {
+      background: #101d38;
+      color: white;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 24px; font-weight: bold; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+    .hero {
+      background: linear-gradient(120deg,#10213f,#1768a5);
+      color: white;
+      padding: 65px 7%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 30px;
+    }
+    .hero h1 { font-size: clamp(32px,5vw,52px); line-height: 1.15; }
+    .hero p { margin: 18px 0; color: #dceaff; }
+    .hero img {
+      width: 100%;
+      border-radius: 18px;
+      height: 280px;
+      object-fit: cover;
+    }
+    .button {
+      display: inline-block;
+      background: #f5b942;
+      color: #15233b;
+      padding: 12px 22px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main { padding: 40px 6%; }
+    .heading { margin-bottom: 22px; }
+    .heading h2 { font-size: 28px; }
+    .heading p { color: #64748b; }
+    .years {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(130px,1fr));
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+    .year {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+    .year h3 { color: #1768a5; font-size: 23px; }
+    .year p { font-size: 13px; color: #64748b; }
+    .course-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px #14213d12;
+      max-width: 650px;
+    }
+    .course-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+    .course-info { padding: 22px; }
+    .course-info h3 { color: #1768a5; margin-bottom: 8px; }
+    .course-info p { color: #64748b; margin-bottom: 15px; }
+    footer {
+      background: #101d38;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 45px;
+    }
+    @media(max-width:700px) {
+      .hero { grid-template-columns: 1fr; padding: 42px 6%; }
+      .hero img { height: 220px; }
+      nav { width: 100%; }
+      nav a { margin: 0 10px 0 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">XENOVA ACADEMY</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#nursing">Nursing</a>
+    <a href="#years">Academic Years</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Learn Today.<br>Lead Tomorrow.</h1>
+    <p>Welcome to Xenova Academy, your destination for comprehensive university-level education and professional development.</p>
+    <a href="#nursing" class="button">Explore Nursing</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=1000" alt="Medical education">
+</section>
+
+<main>
+  <section id="nursing">
+    <div class="heading">
+      <h2>School of Nursing</h2>
+      <p>Bachelor of Science in Nursing (BScN)</p>
+    </div>
+
+    <article class="course-card">
+      <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1000" alt="Nursing students">
+      <div class="course-info">
+        <h3>Bachelor of Science in Nursing</h3>
+        <p>Study nursing sciences, clinical practice, patient care, community health and professional nursing practice.</p>
+        <a href="#years" class="button">View Academic Years</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="years" style="margin-top:45px">
+    <div class="heading">
+      <h2>Nursing Academic Years</h2>
+      <p>Explore the four-year undergraduate programme.</p>
+    </div>
+
+    <div class="years">
+      <div class="year"><h3>Year 1</h3><p>Foundations of Nursing</p></div>
+      <div class="year"><h3>Year 2</h3><p>Clinical Nursing Sciences</p></div>
+      <div class="year"><h3>Year 3</h3><p>Advanced Nursing Practice</p></div>
+      <div class="year"><h3>Year 4</h3><p>Professional Nursing Practice</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h3>XENOVA ACADEMY</h3>
+  <p>Learn • Innovate • Excel</p>
+  <p>© 2026 Xenova Academy. All rights reserved.</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Xenova Academy - Professional university-level online learning.">
+  <title>Xenova Academy | Nursing Department</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fc;
+      color: #17243c;
+      line-height: 1.6;
+    }
+    header {
+      background: #101d38;
+      color: white;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 24px; font-weight: bold; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+    .hero {
+      background: linear-gradient(120deg,#10213f,#1768a5);
+      color: white;
+      padding: 65px 7%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 30px;
+    }
+    .hero h1 { font-size: clamp(32px,5vw,52px); line-height: 1.15; }
+    .hero p { margin: 18px 0; color: #dceaff; }
+    .hero img {
+      width: 100%;
+      border-radius: 18px;
+      height: 280px;
+      object-fit: cover;
+    }
+    .button {
+      display: inline-block;
+      background: #f5b942;
+      color: #15233b;
+      padding: 12px 22px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main { padding: 40px 6%; }
+    .heading { margin-bottom: 22px; }
+    .heading h2 { font-size: 28px; }
+    .heading p { color: #64748b; }
+    .years {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(130px,1fr));
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+    .year {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+    .year h3 { color: #1768a5; font-size: 23px; }
+    .year p { font-size: 13px; color: #64748b; }
+    .course-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px #14213d12;
+      max-width: 650px;
+    }
+    .course-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+    .course-info { padding: 22px; }
+    .course-info h3 { color: #1768a5; margin-bottom: 8px; }
+    .course-info p { color: #64748b; margin-bottom: 15px; }
+    footer {
+      background: #101d38;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 45px;
+    }
+    @media(max-width:700px) {
+      .hero { grid-template-columns: 1fr; padding: 42px 6%; }
+      .hero img { height: 220px; }
+      nav { width: 100%; }
+      nav a { margin: 0 10px 0 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">XENOVA ACADEMY</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#nursing">Nursing</a>
+    <a href="#years">Academic Years</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Learn Today.<br>Lead Tomorrow.</h1>
+    <p>Welcome to Xenova Academy, your destination for comprehensive university-level education and professional development.</p>
+    <a href="#nursing" class="button">Explore Nursing</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=1000" alt="Medical education">
+</section>
+
+<main>
+  <section id="nursing">
+    <div class="heading">
+      <h2>School of Nursing</h2>
+      <p>Bachelor of Science in Nursing (BScN)</p>
+    </div>
+
+    <article class="course-card">
+      <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1000" alt="Nursing students">
+      <div class="course-info">
+        <h3>Bachelor of Science in Nursing</h3>
+        <p>Study nursing sciences, clinical practice, patient care, community health and professional nursing practice.</p>
+        <a href="#years" class="button">View Academic Years</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="years" style="margin-top:45px">
+    <div class="heading">
+      <h2>Nursing Academic Years</h2>
+      <p>Explore the four-year undergraduate programme.</p>
+    </div>
+
+    <div class="years">
+      <div class="year"><h3>Year 1</h3><p>Foundations of Nursing</p></div>
+      <div class="year"><h3>Year 2</h3><p>Clinical Nursing Sciences</p></div>
+      <div class="year"><h3>Year 3</h3><p>Advanced Nursing Practice</p></div>
+      <div class="year"><h3>Year 4</h3><p>Professional Nursing Practice</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h3>XENOVA ACADEMY</h3>
+  <p>Learn • Innovate • Excel</p>
+  <p>© 2026 Xenova Academy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
