@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Assessment | XENOVA ACADEMY</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--light:#eef5fb;--text:#263747;--green:#18865b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:var(--text);line-height:1.7}
+header{background:linear-gradient(120deg,#102b46,#1769aa);color:white;padding:25px 18px}
+nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{max-width:1100px;margin:35px auto 5px;padding:0 18px}
+.hero h1{font-size:clamp(28px,5vw,42px);margin:10px 0}
+.hero p{max-width:750px;color:#e3effa}
+.container{max-width:1100px;margin:25px auto;padding:0 16px}
+.card{background:white;padding:23px;margin-bottom:20px;border-radius:13px;box-shadow:0 3px 14px rgba(20,45,70,.07)}
+h2{color:var(--navy);margin-top:0}
+h3{color:var(--blue);margin-bottom:7px}
+ul,ol{padding-left:24px}
+li{margin-bottom:6px}
+.tag{display:inline-block;background:#e5f1fc;color:#14558c;padding:5px 10px;border-radius:20px;font-size:13px;margin:3px}
+.objective{border-left:4px solid var(--green);padding-left:14px}
+.topic{border-bottom:1px solid #e4eaf0;padding:13px 0}
+.topic:last-child{border-bottom:0}
+.note{background:#edf6ff;border-left:4px solid var(--blue);padding:13px 16px;border-radius:6px;margin:14px 0}
+.warning{background:#fff5e6;border-left:4px solid #d58b18;padding:13px 16px;border-radius:6px;margin:14px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th,td{border:1px solid #dce5ed;padding:10px;text-align:left;vertical-align:top}
+th{background:#eaf2fa;color:var(--navy)}
+button{background:var(--blue);color:white;border:0;border-radius:7px;padding:11px 17px;cursor:pointer;font-size:15px;margin:5px 5px 5px 0}
+button:hover{background:var(--navy)}
+.question{padding:15px 0;border-bottom:1px solid #e5eaf0}
+.question p{font-weight:bold}
+label{display:block;margin:7px 0;cursor:pointer}
+#quiz-result{margin-top:15px;font-weight:bold}
+footer{text-align:center;background:var(--navy);color:white;padding:25px 15px;margin-top:35px}
+footer a{color:#b9dcff}
+@media(max-width:600px){.card{padding:17px}nav{flex-direction:column}table{font-size:12px}th,td{padding:7px}}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<a href="index.html">XENOVA ACADEMY</a>
+<a href="nursing-year1.html">Nursing Year 1</a>
+<a href="index.html">All Courses</a>
+</nav>
+<div class="hero">
+<span class="tag">NURSING</span>
+<span class="tag">YEAR 1</span>
+<span class="tag">TRIMESTER 3</span>
+<h1>Health Assessment</h1>
+<p>A comprehensive introduction to collecting patient information, taking health histories, performing systematic physical examinations, recognising abnormal findings and documenting nursing assessment results.</p>
+</div>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>1. Unit Introduction</h2>
+<p>Health assessment is a systematic process of collecting, analysing and interpreting information about an individual's health status. It helps nurses identify actual and potential health problems, establish a baseline for care, plan nursing interventions and evaluate patient outcomes.</p>
+<p>Assessment is a continuous activity. It begins when a nurse first interacts with a patient and continues throughout the period of care.</p>
+<div class="note"><strong>Key principle:</strong> A nurse should assess the whole person, considering physical, psychological, social, cultural and spiritual factors while respecting the patient's dignity and preferences.</div>
+</section>
+
+<section class="card">
+<h2>2. Learning Objectives</h2>
+<p>By the end of this unit, the learner should be able to:</p>
+<ul class="objective">
+<li>Define health assessment and explain its importance in nursing.</li>
+<li>Differentiate the main types of health assessment.</li>
+<li>Explain the principles of patient history taking.</li>
+<li>Describe the four basic techniques of physical examination.</li>
+<li>Measure and interpret basic vital signs using appropriate reference ranges.</li>
+<li>Perform a systematic general survey and head-to-toe assessment under supervision.</li>
+<li>Describe the assessment of major body systems.</li>
+<li>Explain common pain assessment methods.</li>
+<li>Identify abnormal findings that require escalation or referral.</li>
+<li>Document assessment findings accurately and confidentially.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>3. Course Unit Outline</h2>
+<ol>
+<li>Introduction and principles of health assessment</li>
+<li>Types and methods of assessment</li>
+<li>Patient history taking</li>
+<li>Preparation for physical examination</li>
+<li>General survey and vital signs</li>
+<li>Physical examination techniques</li>
+<li>Head-to-toe assessment</li>
+<li>Assessment of major body systems</li>
+<li>Pain assessment</li>
+<li>Documentation and communication of findings</li>
+<li>Clinical reasoning and patient safety</li>
+<li>Practical exercises and case studies</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>4. Detailed Learning Materials</h2>
+
+<div class="topic">
+<h3>Topic 1: Introduction and Principles of Health Assessment</h3>
+<p>Health assessment is the collection of subjective and objective information to determine a person's health condition.</p>
+<strong>Subjective data</strong>
+<p>Information reported by the patient or caregiver. It includes symptoms, feelings, experiences and health concerns.</p>
+<p>Examples include pain, nausea, dizziness, fatigue and difficulty sleeping.</p>
+<strong>Objective data</strong>
+<p>Information observed, measured or verified by the healthcare professional.</p>
+<p>Examples include temperature, blood pressure, pulse rate, respiratory rate, swelling and laboratory results.</p>
+<strong>Principles of good assessment</strong>
+<ul>
+<li>Obtain informed consent and explain the procedure.</li>
+<li>Maintain privacy and confidentiality.</li>
+<li>Use respectful and culturally sensitive communication.</li>
+<li>Ensure patient comfort and safety.</li>
+<li>Use appropriate equipment and techniques.</li>
+<li>Compare findings with relevant baseline information.</li>
+<li>Document findings promptly and accurately.</li>
+</ul>
+</div>
+
+<div class="topic">
+<h3>Topic 2: Types and Methods of Health Assessment</h3>
+<strong>1. Comprehensive assessment</strong>
+<p>A detailed assessment covering the patient's health history and all major body systems. It is commonly used when establishing a new patient baseline.</p>
+<strong>2. Focused assessment</strong>
+<p>Concentrates on a particular complaint, body system or health problem. For example, a focused respiratory assessment for a patient reporting difficulty breathing.</p>
+<strong>3. Emergency assessment</strong>
+<p>A rapid assessment intended to identify immediate threats to life and support urgent intervention. It prioritises airway, breathing and circulation.</p>
+<strong>4. Follow-up assessment</strong>
+<p>Repeated assessment to monitor progress, identify changes and evaluate the effectiveness of care.</p>
+<strong>Sources of health information</strong>
+<ul>
+<li>The patient.</li>
+<li>Family members or caregivers, where appropriate and with respect for consent.</li>
+<li>Previous medical records.</li>
+<li>Other healthcare professionals.</li>
+<li>Physical examination and investigations.</li>
+</ul>
+</div>
+
+<div class="topic">
+<h3>Topic 3: Patient History Taking</h3>
+<p>Health history taking is a structured interview used to understand a patient's current concerns, past health and personal circumstances.</p>
+<strong>Main components</strong>
+<ol>
+<li><strong>Patient identification:</strong> Relevant identifying and demographic information, following privacy requirements.</li>
+<li><strong>Presenting complaint:</strong> The main reason the patient is seeking care.</li>
+<li><strong>History of present illness:</strong> Detailed information about the current problem.</li>
+<li><strong>Past medical history:</strong> Previous illnesses, operations, admissions and injuries.</li>
+<li><strong>Medication history:</strong> Prescribed medicines, over-the-counter medicines, supplements and allergies.</li>
+<li><strong>Family history:</strong> Relevant illnesses among close family members.</li>
+<li><strong>Social history:</strong> Living conditions, occupation, support systems and relevant lifestyle factors.</li>
+<li><strong>Review of systems:</strong> Questions about symptoms affecting different body systems.</li>
+</ol>
+<strong>Exploring a presenting complaint</strong>
+<p>A structured approach may include:</p>
+<ul>
+<li>Onset: When did the problem begin?</li>
+<li>Location: Where is it experienced?</li>
+<li>Duration: How long has it lasted?</li>
+<li>Character: What does it feel like?</li>
+<li>Aggravating factors: What makes it worse?</li>
+<li>Relieving factors: What makes it better?</li>
+<li>Timing: Is it constant or intermittent?</li>
+<li>Severity: How severe is it?</li>
+</ul>
+<strong>Communication during history taking</strong>
+<ul>
+<li>Begin with open-ended questions.</li>
+<li>Listen without interrupting unnecessarily.</li>
+<li>Use simple, understandable language.</li>
+<li>Avoid judgemental questions.</li>
+<li>Clarify unclear information.</li>
+<li>Summarise important information to confirm accuracy.</li>
+</ul>
+<div class="note"><strong>Example:</strong> Instead of asking only "Do you have pain?", ask "Can you describe the pain and tell me when it started?"</div>
+</div>
+
+<div class="topic">
+<h3>Topic 4: Preparation for Physical Examination</h3>
+<p>Preparation improves the accuracy of findings and protects the patient from unnecessary discomfort or embarrassment.</p>
+<strong>Preparation steps</strong>
+<ol>
+<li>Review available patient information.</li>
+<li>Introduce yourself and explain the examination.</li>
+<li>Obtain informed consent.</li>
+<li>Provide privacy and appropriate draping.</li>
+<li>Perform hand hygiene.</li>
+<li>Prepare clean and functioning equipment.</li>
+<li>Position the patient appropriately.</li>
+<li>Observe infection prevention precautions.</li>
+</ol>
+<strong>Common assessment equipment</strong>
+<ul>
+<li>Stethoscope.</li>
+<li>Thermometer.</li>
+<li>Blood pressure apparatus.</li>
+<li>Watch or timer for pulse and respiratory rate.</li>
+<li>Pulse oximeter.</li>
+<li>Weighing scale and height measuring equipment.</li>
+<li>Penlight.</li>
+<li>Measuring tape.</li>
+<li>Gloves and other required protective equipment.</li>
+</ul>
+</div>
+
+<div class="topic">
+<h3>Topic 5: General Survey and Vital Signs</h3>
+<p>The general survey is the initial observation of a patient's overall appearance, behaviour and physical condition.</p>
+<strong>Areas observed</strong>
+<ul>
+<li>General appearance and level of consciousness.</li>
+<li>Body posture and movement.</li>
+<li>Facial expression.</li>
+<li>Speech and behaviour.</li>
+<li>Visible breathing difficulty.</li>
+<li>Skin colour and visible abnormalities.</li>
+<li>Signs of distress or discomfort.</li>
+</ul>
+<h3>Vital Signs</h3>
+<p>Vital signs are measurements used to assess essential physiological functions.</p>
+<table>
+<thead><tr><th>Vital sign</th><th>Meaning</th><th>Common adult resting reference</th></tr></thead>
+<tbody>
+<tr><td>Temperature</td><td>Measurement of body temperature.</td><td>Approximately 36.5–37.5°C, depending on method and context.</td></tr>
+<tr><td>Pulse</td><td>Heartbeats counted per minute.</td><td>Usually 60–100 beats per minute.</td></tr>
+<tr><td>Respiratory rate</td><td>Breaths counted per minute.</td><td>Usually 12–20 breaths per minute.</td></tr>
+<tr><td>Blood pressure</td><td>Pressure of blood against arterial walls.</td><td>Interpret using the patient's context and current clinical guidance; 120/80 mmHg is a familiar reference, not a universal target.</td></tr>
+<tr><td>Oxygen saturation</td><td>Estimate of oxygen saturation in peripheral blood.</td><td>Often 95–100% in healthy adults at sea level, but individual targets vary.</td></tr>
+</tbody>
+</table>
+<strong>Pulse assessment</strong>
+<p>Pulse is assessed by palpating an artery and evaluating rate, rhythm and strength. Common sites include radial, brachial, carotid, femoral, popliteal, posterior tibial and dorsalis pedis arteries.</p>
+<strong>Respiratory assessment</strong>
+<p>Observe the rate, rhythm, depth and effort of breathing. Look for signs such as accessory muscle use, abnormal breathing sounds and difficulty speaking because of breathlessness.</p>
+<strong>Blood pressure assessment</strong>
+<ul>
+<li>Use a correctly sized cuff.</li>
+<li>Position the patient comfortably.</li>
+<li>Support the arm at approximately heart level.</li>
+<li>Allow rest before measurement when circumstances permit.</li>
+<li>Record the reading, arm, position and relevant circumstances.</li>
+</ul>
+<div class="warning">Vital sign ranges are guides, not stand-alone diagnostic criteria. Age, pregnancy, altitude, medication, illness and individual clinical circumstances affect interpretation. Follow local clinical protocols and escalate concerning findings promptly.</div>
+</div>
+
+<div class="topic">
+<h3>Topic 6: Physical Examination Techniques</h3>
+<p>Four fundamental techniques are used during many physical examinations.</p>
+<strong>1. Inspection</strong>
+<p>Systematic observation using sight, and sometimes smell, to identify visible or noticeable features.</p>
+<p>Examples: skin colour, swelling, posture, wounds and breathing effort.</p>
+<strong>2. Palpation</strong>
+<p>Using the hands and fingers to assess structures such as temperature, texture, tenderness, swelling and pulses.</p>
+<p>Light palpation assesses superficial structures; deeper palpation is performed only when appropriate and within the practitioner's competence.</p>
+<strong>3. Percussion</strong>
+<p>Tapping the body surface to produce sounds that provide information about underlying structures.</p>
+<p>Common percussion sounds include:</p>
+<ul>
+<li><strong>Resonance:</strong> Often heard over normal air-filled lung tissue.</li>
+<li><strong>Dullness:</strong> May occur over solid organs or fluid-filled areas.</li>
+<li><strong>Tympany:</strong> A drum-like sound often heard over air-filled abdominal structures.</li>
+</ul>
+<strong>4. Auscultation</strong>
+<p>Listening to internal body sounds, usually using a stethoscope.</p>
+<p>Examples include heart sounds, breath sounds and bowel sounds.</p>
+<div class="note"><strong>Abdominal examination:</strong> The usual sequence is inspection, auscultation, percussion and palpation. Auscultation is performed before percussion and palpation because touching the abdomen can alter bowel sounds.</div>
+</div>
+
+<div class="topic">
+<h3>Topic 7: Head-to-Toe Assessment</h3>
+<p>A head-to-toe assessment is an organised examination that proceeds through the body in a systematic manner.</p>
+<strong>General appearance</strong>
+<ul>
+<li>Level of consciousness and orientation.</li>
+<li>Comfort, mobility and posture.</li>
+<li>Visible distress and general hygiene.</li>
+</ul>
+<strong>Head and face</strong>
+<ul>
+<li>Inspect head shape and facial symmetry.</li>
+<li>Observe facial expression and movements.</li>
+<li>Assess for visible swelling, injuries or abnormalities.</li>
+</ul>
+<strong>Eyes</strong>
+<ul>
+<li>Inspect eyelids, conjunctiva and sclera.</li>
+<li>Assess pupils and their response to light when indicated.</li>
+<li>Ask about visual changes.</li>
+</ul>
+<strong>Ears</strong>
+<ul>
+<li>Inspect external ears.</li>
+<li>Ask about pain, discharge or hearing difficulty.</li>
+<li>Assess hearing using appropriate methods when required.</li>
+</ul>
+<strong>Nose and mouth</strong>
+<ul>
+<li>Inspect nasal passages and external nose.</li>
+<li>Observe lips, oral mucosa, teeth and tongue.</li>
+<li>Assess swallowing or speech concerns where indicated.</li>
+</ul>
+<strong>Neck</strong>
+<ul>
+<li>Observe symmetry and movement.</li>
+<li>Assess relevant lymph nodes and thyroid structures when indicated and within competence.</li>
+<li>Observe for visible neck swelling.</li>
+</ul>
+<strong>Chest</strong>
+<ul>
+<li>Observe chest shape and respiratory movement.</li>
+<li>Assess breathing effort and symmetry.</li>
+<li>Auscultate lung fields when indicated.</li>
+</ul>
+<strong>Abdomen</strong>
+<ul>
+<li>Inspect contour and visible abnormalities.</li>
+<li>Auscultate bowel sounds.</li>
+<li>Percuss and palpate when appropriate and within competence.</li>
+<li>Ask about pain, bowel habits and digestive symptoms.</li>
+</ul>
+<strong>Limbs</strong>
+<ul>
+<li>Observe symmetry and movement.</li>
+<li>Assess relevant peripheral pulses.</li>
+<li>Look for swelling, skin changes and deformities.</li>
+<li>Assess strength and sensation when indicated.</li>
+</ul>
+<strong>Skin</strong>
+<ul>
+<li>Inspect colour, moisture and integrity.</li>
+<li>Identify wounds, rashes, pressure injuries or bruising.</li>
+<li>Assess temperature and relevant skin changes.</li>
+</ul>
+</div>
+
+<div class="topic">
+<h3>Topic 8: Assessment of Major Body Systems</h3>
+<strong>Cardiovascular system</strong>
+<p>Assessment includes heart rate, rhythm, blood pressure, peripheral pulses, capillary refill where appropriate, swelling and symptoms such as chest discomfort or dizziness.</p>
+<strong>Respiratory system</strong>
+<p>Assess respiratory rate, depth, effort, chest movement, oxygen saturation where indicated and breath sounds. Ask about cough, sputum, wheezing and breathlessness.</p>
+<strong>Gastrointestinal system</strong>
+<p>Ask about appetite, nausea, vomiting, abdominal pain and bowel habits. Assess the abdomen using the correct examination sequence.</p>
+<strong>Neurological system</strong>
+<p>Assess consciousness, orientation, speech, pupil response, movement, strength and sensation as appropriate. New weakness, sudden speech difficulty, seizures or reduced consciousness require urgent escalation.</p>
+<strong>Musculoskeletal system</strong>
+<p>Assess posture, gait, joint movement, muscle strength, pain and functional ability.</p>
+<strong>Urinary system</strong>
+<p>Ask about urination frequency, pain, urgency, urine changes and continence. Report concerning findings for further evaluation.</p>
+<strong>Reproductive system</strong>
+<p>Obtain relevant history respectfully and privately. Examinations require informed consent, appropriate professional competence and suitable chaperone arrangements in line with policy.</p>
+<strong>Integumentary system</strong>
+<p>Assess skin, hair and nails for colour, integrity, lesions, wounds, temperature and other relevant abnormalities.</p>
+</div>
+
+<div class="topic">
+<h3>Topic 9: Pain Assessment</h3>
+<p>Pain is an unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage.</p>
+<strong>Types of pain</strong>
+<ul>
+<li><strong>Acute pain:</strong> Usually begins suddenly and is associated with a recent injury, illness or procedure.</li>
+<li><strong>Chronic pain:</strong> Persists or recurs over an extended period.</li>
+<li><strong>Somatic pain:</strong> Arises from structures such as skin, muscles and bones.</li>
+<li><strong>Visceral pain:</strong> Arises from internal organs.</li>
+<li><strong>Neuropathic pain:</strong> Associated with injury or dysfunction of the nervous system.</li>
+</ul>
+<strong>Pain assessment questions</strong>
+<ul>
+<li>Where is the pain?</li>
+<li>When did it begin?</li>
+<li>How would you describe it?</li>
+<li>Does it spread to another area?</li>
+<li>What makes it worse or better?</li>
+<li>How severe is it?</li>
+<li>How does it affect sleep and daily activities?</li>
+</ul>
+<strong>Numerical rating scale</strong>
+<p>A patient may be asked to rate pain from 0 to 10, where 0 means no pain and 10 means the worst pain imaginable. Use an appropriate alternative scale for children or people who cannot reliably use a numerical scale.</p>
+<div class="note"><strong>Nursing responsibility:</strong> Believe and document the patient's report, assess associated symptoms, communicate significant findings and evaluate the response to interventions.</div>
+</div>
+
+<div class="topic">
+<h3>Topic 10: Documentation and Communication of Findings</h3>
+<p>Documentation creates a record of assessment findings and supports continuity, accountability and safe patient care.</p>
+<strong>Principles of documentation</strong>
+<ul>
+<li>Record findings accurately and promptly.</li>
+<li>Use clear, objective and professional language.</li>
+<li>Distinguish patient-reported symptoms from observed findings.</li>
+<li>Include date, time and appropriate identification.</li>
+<li>Record relevant actions, referrals and patient responses.</li>
+<li>Correct errors according to institutional policy.</li>
+<li>Maintain confidentiality and secure records.</li>
+</ul>
+<strong>Example of objective documentation</strong>
+<p>"Patient reports headache beginning this morning. Patient is alert and responds appropriately. Vital signs measured and recorded in the observation chart. Findings communicated to the supervising nurse for further review."</p>
+<strong>Communication of urgent findings</strong>
+<p>Use the approved escalation pathway. A structured communication tool such as SBAR can help:</p>
+<ul>
+<li><strong>Situation:</strong> What is happening now?</li>
+<li><strong>Background:</strong> What relevant history is known?</li>
+<li><strong>Assessment:</strong> What are your findings?</li>
+<li><strong>Recommendation:</strong> What action or review is required?</li>
+</ul>
+</div>
+
+<div class="topic">
+<h3>Topic 11: Clinical Reasoning and Patient Safety</h3>
+<p>Clinical reasoning involves interpreting information, recognising patterns, identifying priorities and deciding what action is appropriate within the nurse's role.</p>
+<strong>Assessment-related safety practices</strong>
+<ul>
+<li>Confirm patient identity using approved identifiers.</li>
+<li>Check allergies and relevant risks.</li>
+<li>Use standard precautions and hand hygiene.</li>
+<li>Recognise deterioration and seek help promptly.</li>
+<li>Never ignore abnormal findings.</li>
+<li>Do not make assumptions from one measurement alone.</li>
+<li>Respect consent, privacy and professional boundaries.</li>
+<li>Work within your training and scope of practice.</li>
+</ul>
+<div class="warning"><strong>Urgent escalation:</strong> Severe breathing difficulty, chest pain, uncontrolled bleeding, sudden neurological changes, seizures or reduced consciousness require immediate assessment and escalation according to emergency procedures.</div>
+</div>
+
+<div class="topic">
+<h3>Topic 12: Practical Exercises and Case Studies</h3>
+<strong>Practical exercise A: Vital signs</strong>
+<p>Under supervision, practise measuring temperature, pulse, respiratory rate, blood pressure and oxygen saturation. Record the results and discuss factors that may affect the readings.</p>
+<strong>Practical exercise B: Patient history</strong>
+<p>Conduct a simulated interview with a classmate acting as a patient. Obtain a presenting complaint, relevant history and review of systems. Practise summarising the information.</p>
+<strong>Practical exercise C: Head-to-toe assessment</strong>
+<p>Use a checklist to practise a systematic assessment in a simulated environment, maintaining privacy, consent and infection prevention.</p>
+<strong>Case study 1: Breathlessness</strong>
+<p>A patient reports increasing difficulty breathing. The nurse observes the patient's respiratory effort and obtains relevant observations. The findings are promptly communicated for urgent clinical review.</p>
+Questions:
+<ol>
+<li>Which immediate observations are important?</li>
+<li>Why should the nurse assess breathing effort?</li>
+<li>Which findings require urgent escalation?</li>
+</ol>
+<strong>Case study 2: Abdominal discomfort</strong>
+<p>A patient reports abdominal pain and nausea. The nurse obtains a history, assesses relevant vital signs and performs an appropriate abdominal assessment within their competence.</p>
+Questions:
+<ol>
+<li>Which history questions should be asked?</li>
+<li>What is the correct abdominal examination sequence?</li>
+<li>Why should findings be documented carefully?</li>
+</ol>
+</div>
+</section>
+
+<section class="card">
+<h2>5. Practical Learning Activities</h2>
+<ol>
+<li>Demonstrate hand hygiene and preparation for patient assessment.</li>
+<li>Practise taking a structured patient history.</li>
+<li>Measure and record vital signs under supervision.</li>
+<li>Practise inspection, palpation, percussion and auscultation.</li>
+<li>Complete a simulated head-to-toe assessment.</li>
+<li>Practise pain assessment using an appropriate scale.</li>
+<li>Write a sample nursing assessment record.</li>
+<li>Present a patient case using SBAR communication.</li>
+</ol>
+<div class="warning">All clinical practice must be supervised appropriately. This educational unit is not a substitute for clinical instruction, institutional protocols or professional assessment.</div>
+</section>
+
+<section class="card">
+<h2>6. Assessment and Examination Preparation</h2>
+<h3>Possible continuous assessment activities</h3>
+<ul>
+<li>Written test on health assessment principles.</li>
+<li>Patient history-taking exercise.</li>
+<li>Vital signs practical examination.</li>
+<li>Head-to-toe assessment demonstration.</li>
+<li>Clinical documentation exercise.</li>
+<li>Case study presentation.</li>
+<li>End-of-unit written and practical examination.</li>
+</ul>
+<h3>Revision questions</h3>
+<ol>
+<li>Define health assessment and explain its importance.</li>
+<li>Differentiate subjective and objective data with examples.</li>
+<li>Describe the four main types of health assessment.</li>
+<li>Explain the components of a patient health history.</li>
+<li>Discuss the principles of effective history taking.</li>
+<li>Describe the four physical examination techniques.</li>
+<li>Explain how to assess pulse, respiration and blood pressure.</li>
+<li>Describe the steps involved in a head-to-toe assessment.</li>
+<li>Explain how pain can be assessed.</li>
+<li>Discuss the importance of accurate nursing documentation.</li>
+<li>Explain the SBAR communication framework.</li>
+<li>Identify findings that require urgent escalation.</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>7. Interactive Practice Examination</h2>
+<p>Select one answer for each question, then submit to see your score.</p>
+<form id="quiz">
+<div class="question">
+<p>1. Health assessment is primarily used to:</p>
+<label><input type="radio" name="q1" value="a"> Collect information about a person's health status</label>
+<label><input type="radio" name="q1" value="b"> Replace all laboratory investigations</label>
+<label><input type="radio" name="q1" value="c"> Prescribe medication independently</label>
+</div>
+<div class="question">
+<p>2. Which is subjective data?</p>
+<label><input type="radio" name="q2" value="a"> Blood pressure reading</label>
+<label><input type="radio" name="q2" value="b"> Patient-reported headache</label>
+<label><input type="radio" name="q2" value="c"> Measured temperature</label>
+</div>
+<div class="question">
+<p>3. Which technique involves listening to internal body sounds?</p>
+<label><input type="radio" name="q3" value="a"> Inspection</label>
+<label><input type="radio" name="q3" value="b"> Palpation</label>
+<label><input type="radio" name="q3" value="c"> Auscultation</label>
+</div>
+<div class="question">
+<p>4. Which sequence is generally correct for abdominal examination?</p>
+<label><input type="radio" name="q4" value="a"> Inspection, auscultation, percussion, palpation</label>
+<label><input type="radio" name="q4" value="b"> Palpation, percussion, inspection, auscultation</label>
+<label><input type="radio" name="q4" value="c"> Auscultation, palpation, inspection, percussion</label>
+</div>
+<div class="question">
+<p>5. A common resting adult pulse reference range is:</p>
+<label><input type="radio" name="q5" value="a"> 20–40 beats per minute</label>
+<label><input type="radio" name="q5" value="b"> 60–100 beats per minute</label>
+<label><input type="radio" name="q5" value="c"> 120–160 beats per minute</label>
+</div>
+<div class="question">
+<p>6. Which is an important part of patient history taking?</p>
+<label><input type="radio" name="q6" value="a"> Ignoring medication allergies</label>
+<label><input type="radio" name="q6" value="b"> Avoiding patient questions</label>
+<label><input type="radio" name="q6" value="c"> Asking about past medical history</label>
+</div>
+<div class="question">
+<p>7. Which tool is commonly used to assess pain intensity?</p>
+<label><input type="radio" name="q7" value="a"> Numerical rating scale</label>
+<label><input type="radio" name="q7" value="b"> Height chart</label>
+<label><input type="radio" name="q7" value="c"> Food diary</label>
+</div>
+<div class="question">
+<p>8. What should a nurse do before a physical examination?</p>
+<label><input type="radio" name="q8" value="a"> Begin without explaining the procedure</label>
+<label><input type="radio" name="q8" value="b"> Explain the examination and obtain consent</label>
+<label><input type="radio" name="q8" value="c"> Ignore patient privacy</label>
+</div>
+<div class="question">
+<p>9. In SBAR, the letter B stands for:</p>
+<label><input type="radio" name="q9" value="a"> Breathing</label>
+<label><input type="radio" name="q9" value="b"> Background</label>
+<label><input type="radio" name="q9" value="c"> Blood pressure</label>
+</div>
+<div class="question">
+<p>10. Which finding requires urgent escalation?</p>
+<label><input type="radio" name="q10" value="a"> Severe difficulty breathing</label>
+<label><input type="radio" name="q10" value="b"> A patient asking for drinking water</label>
+<label><input type="radio" name="q10" value="c"> A patient requesting an explanation</label>
+</div>
+<div class="question">
+<p>11. Which is an example of objective data?</p>
+<label><input type="radio" name="q11" value="a"> Patient reports dizziness</label>
+<label><input type="radio" name="q11" value="b"> Patient says they feel weak</label>
+<label><input type="radio" name="q11" value="c"> Measured temperature of 38.5°C</label>
+</div>
+<div class="question">
+<p>12. What is the main purpose of documentation?</p>
+<label><input type="radio" name="q12" value="a"> To support communication and continuity of care</label>
+<label><input type="radio" name="q12" value="b"> To replace patient assessment</label>
+<label><input type="radio" name="q12" value="c"> To share confidential information publicly</label>
+</div>
+<div class="question">
+<p>13. Which is part of the general survey?</p>
+<label><input type="radio" name="q13" value="a"> Only laboratory results</label>
+<label><input type="radio" name="q13" value="b"> General appearance and behaviour</label>
+<label><input type="radio" name="q13" value="c"> Only family medical history</label>
+</div>
+<div class="question">
+<p>14. Which assessment focuses on a particular complaint?</p>
+<label><input type="radio" name="q14" value="a"> Comprehensive assessment</label>
+<label><input type="radio" name="q14" value="b"> Follow-up assessment</label>
+<label><input type="radio" name="q14" value="c"> Focused assessment</label>
+</div>
+<div class="question">
+<p>15. Which action supports patient confidentiality?</p>
+<label><input type="radio" name="q15" value="a"> Discussing patient details in public</label>
+<label><input type="radio" name="q15" value="b"> Sharing records only through authorised channels</label>
+<label><input type="radio" name="q15" value="c"> Posting patient details online</label>
+</div>
+<button type="button" onclick="markQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('quiz-result').textContent=''">Reset</button>
+<div id="quiz-result" aria-live="polite"></div>
+</form>
+</section>
+
+<section class="card">
+<h2>8. References and Further Reading</h2>
+<ul>
+<li>Jarvis, C. and Eckhardt, A. – <em>Physical Examination and Health Assessment</em>.</li>
+<li>Bickley, L.S. – <em>Bates' Guide to Physical Examination and History Taking</em>.</li>
+<li>Potter, P.A. et al. – <em>Fundamentals of Nursing</em>.</li>
+<li>World Health Organization – <a href="https://www.who.int/health-topics/patient-safety" target="_blank" rel="noopener">Patient Safety</a>.</li>
+<li>World Health Organization – <a href="https://www.who.int/" target="_blank" rel="noopener">Official WHO website</a>.</li>
+<li>Kenya Ministry of Health – <a href="https://www.health.go.ke/" target="_blank" rel="noopener">Official Ministry of Health website</a>.</li>
+<li>National and institutional nursing assessment guidelines and clinical skills manuals.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>9. Unit Summary</h2>
+<p>Health assessment is a foundation of safe nursing practice. It involves collecting subjective and objective information, taking a structured health history, performing physical examinations, measuring vital signs, assessing pain and documenting findings.</p>
+<p>A competent nurse uses systematic assessment, effective communication, clinical reasoning, ethical conduct and timely escalation to identify patient needs and support appropriate care.</p>
+</section>
+
+</main>
+
+<footer>
+<h3 style="color:white">XENOVA ACADEMY</h3>
+<p>Learn • Innovate • Excel</p>
+<p>Health Assessment | Nursing Year 1</p>
+<a href="nursing-year1.html">Back to Nursing Year 1</a>
+</footer>
+
+<script>
+function markQuiz(){
+const answers={
+q1:"a",q2:"b",q3:"c",q4:"a",q5:"b",
+q6:"c",q7:"a",q8:"b",q9:"b",q10:"a",
+q11:"c",q12:"a",q13:"b",q14:"c",q15:"b"
+};
+let score=0;
+let unanswered=0;
+for(const question in answers){
+const selected=document.querySelector('input[name="'+question+'"]:checked');
+if(!selected){unanswered++;}
+else if(selected.value===answers[question]){score++;}
+}
+const result=document.getElementById("quiz-result");
+if(unanswered>0){
+result.textContent="Please answer all questions. Unanswered: "+unanswered;
+return;
+}
+result.textContent="Your score: "+score+" / 15. "+
+(score>=13?"Excellent work!":
+score>=9?"Good effort. Review the topics and try again.":
+"Keep studying the notes and try again.");
+}
+</script>
+
+</body>
+</html>
