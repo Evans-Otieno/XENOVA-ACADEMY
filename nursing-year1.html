@@ -5,92 +5,257 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nursing Year 1 | Xenova Academy</title>
 <style>
+:root{--navy:#10243e;--blue:#1769aa;--pale:#edf5fc;--ink:#263445;--green:#23834d}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f6fb;color:#192941;line-height:1.6}
-header{background:#10213f;color:white;padding:22px 6%}
-header a{color:#fff;text-decoration:none}
-main{max-width:1100px;margin:auto;padding:30px 5%}
-.hero{background:linear-gradient(120deg,#10213f,#1768a5);color:white;padding:30px;border-radius:14px}
-h1{margin-top:0}
-.trimester{background:white;margin-top:25px;padding:22px;border-radius:12px;box-shadow:0 3px 12px #0000000b}
-.trimester h2{color:#1768a5}
-.unit{border:1px solid #e0e7ef;border-radius:9px;padding:15px;margin:13px 0}
-.unit h3{margin:0 0 5px}
-.code{font-size:12px;color:#1768a5;font-weight:bold}
-.unit p{color:#596a80;margin:5px 0}
-.tag{display:inline-block;background:#e8f2ff;color:#1768a5;padding:4px 9px;border-radius:5px;font-size:12px}
-.back{display:inline-block;margin-top:20px;background:#1768a5;color:white;text-decoration:none;padding:11px 18px;border-radius:6px}
-footer{text-align:center;background:#10213f;color:white;padding:20px;margin-top:40px}
+body{margin:0;background:#f3f6fa;color:var(--ink);font-family:Arial,sans-serif;line-height:1.6}
+header{background:linear-gradient(120deg,#10243e,#1769aa);color:white;padding:32px 6%}
+header a{color:white;text-decoration:none}
+header h1{font-size:32px;margin:18px 0 5px}
+nav{background:white;padding:14px 6%;box-shadow:0 2px 8px #0001;position:sticky;top:0;z-index:5}
+nav a{color:#1769aa;text-decoration:none;font-weight:bold;margin-right:16px}
+main{max-width:1100px;margin:25px auto;padding:0 18px}
+.hero{background:white;border-radius:13px;overflow:hidden;box-shadow:0 3px 12px #0001;margin-bottom:24px}
+.hero img{width:100%;height:230px;object-fit:cover;display:block}
+.hero-content{padding:22px}
+h2{color:#1769aa;margin-top:0}
+.trimester{background:white;padding:23px;border-radius:12px;margin-bottom:23px;box-shadow:0 3px 12px #0001}
+.unit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.unit{border:1px solid #dfe7ef;border-radius:10px;padding:16px;background:#fff;display:flex;flex-direction:column}
+.unit h3{font-size:17px;color:#102f50;margin:0 0 8px}
+.unit p{font-size:14px;color:#586879;flex:1;margin:0 0 12px}
+.unit a{display:inline-block;text-align:center;background:#1769aa;color:white;padding:9px 12px;text-decoration:none;border-radius:6px;font-weight:bold}
+.unit a:hover{background:#10243e}
+.status{font-size:12px;color:var(--green);font-weight:bold;margin-bottom:7px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.stat{background:#edf5fc;padding:17px;border-radius:10px;text-align:center}
+.stat strong{display:block;font-size:25px;color:#1769aa}
+.note{background:#fff7e5;border-left:4px solid #d99b25;padding:15px;border-radius:6px}
+footer{background:#10243e;color:white;text-align:center;padding:25px;margin-top:35px}
+@media(max-width:600px){header h1{font-size:26px}.hero img{height:160px}.trimester{padding:16px}nav{position:static}}
 </style>
 </head>
 <body>
+
 <header>
-<a href="index.html"><strong>XENOVA ACADEMY</strong></a>
+<a href="index.html">← Xenova Academy Home</a>
+<h1>Bachelor-Level Nursing Studies</h1>
+<p>Year 1 Learning Programme</p>
+<p>Learn • Innovate • Excel</p>
 </header>
+
+<nav>
+<a href="#overview">Overview</a>
+<a href="#trimester1">Trimester 1</a>
+<a href="#trimester2">Trimester 2</a>
+<a href="#trimester3">Trimester 3</a>
+</nav>
+
 <main>
-<section class="hero">
-<p>NURSING DEPARTMENT / BScN</p>
-<h1>Year 1 – Nursing Sciences</h1>
-<p>Foundations of nursing, biomedical sciences, communication and community health.</p>
-<span class="tag">Academic Year 1</span>
-</section>
+<div class="hero" id="overview">
+<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1400&q=85" alt="Nursing education and healthcare">
+<div class="hero-content">
+<h2>Welcome to Nursing – Year 1</h2>
+<p>Build a strong foundation in nursing science, human anatomy, physiology, communication, community health, patient assessment and safe clinical practice.</p>
+<p>This learning programme is organised into three trimesters. Select a unit to open its study notes, learning objectives, lessons, revision questions and interactive examination.</p>
+<div class="summary">
+<div class="stat"><strong>3</strong>Trimesters</div>
+<div class="stat"><strong>20</strong>Learning units</div>
+<div class="stat"><strong>1</strong>Study year</div>
+</div>
+</div>
+</div>
 
-<section class="trimester">
+<div class="note">
+<strong>Academic note:</strong> This is an educational Year 1 learning structure assembled for Xenova Academy. Unit names and trimester placement are a working study outline, not a verified official curriculum of a particular university. Compare it with your institution's approved programme.
+</div>
+
+<section class="trimester" id="trimester1">
 <h2>Trimester 1</h2>
+<p>Foundational knowledge in health, communication, community nursing and basic sciences.</p>
+<div class="unit-grid">
+
 <div class="unit">
-<h3>HIV/AIDS</h3>
-<p>Introduction to HIV, transmission, prevention, diagnosis, treatment and patient support.</p>
-<span class="tag">Biomedical and Public Health</span>
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>1. HIV/AIDS</h3>
+<p>HIV transmission, disease progression, diagnosis, treatment, prevention and nursing care.</p>
+<a href="hiv-aids.html">Open Unit</a>
 </div>
+
 <div class="unit">
-<h3>Communication Skills</h3>
-<p>Professional communication, interpersonal relationships, therapeutic communication and healthcare documentation.</p>
-<span class="tag">Professional Skills</span>
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>2. Communication Skills</h3>
+<p>Therapeutic communication, patient interviews, documentation, handover and professional interaction.</p>
+<a href="communication-skills.html">Open Unit</a>
 </div>
+
 <div class="unit">
-<h3>Community Health Nursing I</h3>
-<p>Introduction to community health, primary healthcare, community assessment and disease prevention.</p>
-<span class="tag">Nursing Practice</span>
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>3. Community Health Nursing I</h3>
+<p>Primary healthcare, community assessment, prevention, epidemiology and the nurse's community role.</p>
+<a href="community-health-nursing-1.html">Open Unit</a>
 </div>
+
 <div class="unit">
-<h3>Computer Applications</h3>
-<p>Computer fundamentals, operating systems, word processing, spreadsheets and digital information management.</p>
-<span class="tag">Technology</span>
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>4. Computer Applications</h3>
+<p>Computer fundamentals, office applications, networks, health information systems and cybersecurity.</p>
+<a href="computer-applications.html">Open Unit</a>
 </div>
+
 <div class="unit">
-<h3>Human Anatomy I</h3>
-<p>Introduction to human anatomy, anatomical terminology, cells, tissues and the skeletal system.</p>
-<span class="tag">Biomedical Science</span>
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>5. Human Anatomy I</h3>
+<p>Cells, tissues, anatomical terminology, skeletal system, joints and muscular system.</p>
+<a href="human-anatomy-1.html">Open Unit</a>
 </div>
+
 <div class="unit">
-<h3>Biochemistry</h3>
-<p>Biomolecules, carbohydrates, proteins, lipids, enzymes and basic metabolic processes.</p>
-<span class="tag">Biomedical Science</span>
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>6. Biochemistry</h3>
+<p>Water, carbohydrates, proteins, lipids, enzymes, vitamins, minerals and metabolism.</p>
+<a href="biochemistry.html">Open Unit</a>
+</div>
+
 </div>
 </section>
 
-<section class="trimester">
+<section class="trimester" id="trimester2">
 <h2>Trimester 2</h2>
-<div class="unit"><h3>Human Physiology I</h3><p>Cell physiology, homeostasis, blood and basic body functions.</p></div>
-<div class="unit"><h3>Fundamentals of Nursing</h3><p>Nursing principles, patient safety, infection prevention, hygiene and basic patient care.</p></div>
-<div class="unit"><h3>Advanced Medical Microbiology</h3><p>Microorganisms, pathogenicity, infection, immunity and laboratory diagnosis.</p></div>
-<div class="unit"><h3>Human Anatomy II</h3><p>Detailed study of major body systems, including cardiovascular and respiratory anatomy.</p></div>
-<div class="unit"><h3>Nutrition and Health</h3><p>Nutrients, balanced diets, nutritional assessment and nutritional requirements across life stages.</p></div>
-<div class="unit"><h3>Medical Biochemistry</h3><p>Metabolism, biochemical pathways, vitamins and clinical applications of biochemistry.</p></div>
+<p>Understanding the human body, disease-causing organisms, nutrition and nursing practice.</p>
+<div class="unit-grid">
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>7. Human Physiology I</h3>
+<p>Homeostasis, cell physiology, blood, cardiovascular and respiratory physiology.</p>
+<a href="human-physiology-1.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>8. Fundamentals of Nursing</h3>
+<p>Nursing principles, ethics, nursing process, infection prevention, hygiene and basic patient care.</p>
+<a href="fundamentals-of-nursing.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>9. Advanced Medical Microbiology</h3>
+<p>Bacteria, viruses, fungi, parasites, immunity, antimicrobial resistance and infection control.</p>
+<a href="advanced-medical-microbiology.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>10. Human Anatomy II</h3>
+<p>Nervous system, brain, spinal cord, sensory organs, endocrine and digestive anatomy.</p>
+<a href="human-anatomy-2.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>11. Nutrition and Health</h3>
+<p>Nutrients, balanced diets, nutritional assessment, malnutrition and therapeutic nutrition.</p>
+<a href="nutrition-and-health.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>12. Medical Biochemistry</h3>
+<p>Biochemical processes, metabolism, enzymes, hormones and clinical biochemical investigations.</p>
+<a href="medical-biochemistry.html">Open Unit</a>
+</div>
+
+</div>
+</section>
+
+<section class="trimester" id="trimester3">
+<h2>Trimester 3</h2>
+<p>Applying knowledge of body systems, community health, clinical assessment and medicines.</p>
+<div class="unit-grid">
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>13. Human Physiology II</h3>
+<p>Nervous, endocrine, digestive, renal and reproductive physiology, plus fluid balance.</p>
+<a href="human-physiology-2.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>14. Human Anatomy III</h3>
+<p>Cardiovascular, respiratory, digestive, urinary, reproductive and lymphatic anatomy.</p>
+<a href="human-anatomy-3.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>15. Community Health Nursing II</h3>
+<p>Community assessment, disease surveillance, maternal health, immunisation and home-based care.</p>
+<a href="community-health-nursing-2.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>16. Health Assessment</h3>
+<p>Patient history, physical examination, vital signs, assessment techniques and documentation.</p>
+<a href="health-assessment.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>17. Pharmacology I</h3>
+<p>Drug classifications, pharmacokinetics, pharmacodynamics, medication calculations and safety.</p>
+<a href="pharmacology-1.html">Open Unit</a>
+</div>
+
+<div class="unit">
+<div class="status">LEARNING MATERIAL AVAILABLE</div>
+<h3>18. Pathophysiology</h3>
+<p>Cell injury, inflammation, fluid imbalance and mechanisms of common diseases.</p>
+<a href="pathophysiology.html">Open Unit</a>
+</div>
+
+</div>
 </section>
 
 <section class="trimester">
-<h2>Trimester 3</h2>
-<div class="unit"><h3>Human Physiology II</h3><p>Cardiovascular, respiratory, renal, digestive and endocrine physiology.</p></div>
-<div class="unit"><h3>Human Anatomy III</h3><p>Detailed anatomy of the nervous, reproductive and other major organ systems.</p></div>
-<div class="unit"><h3>Community Health Nursing II</h3><p>Community diagnosis, health promotion, epidemiology and community-based interventions.</p></div>
-<div class="unit"><h3>Health Assessment</h3><p>Patient history, physical examination, vital signs and systematic health assessment.</p></div>
-<div class="unit"><h3>Pharmacology I</h3><p>Drug classifications, pharmacokinetics, pharmacodynamics, dosage principles and medication safety.</p></div>
-<div class="unit"><h3>Pathophysiology</h3><p>Mechanisms of disease, cellular injury, inflammation and alterations in normal body functions.</p></div>
+<h2>Additional Study and Review</h2>
+<p>Use these resources to strengthen your Year 1 learning. They are supplementary links, not additional units in the 18-unit trimester list above.</p>
+<div class="unit-grid">
+<div class="unit">
+<h3>Year 1 Study Guide</h3>
+<p>Review the programme structure, study habits, learning objectives and examination preparation.</p>
+<a href="#overview">Return to Overview</a>
+</div>
+<div class="unit">
+<h3>Review and Self-Assessment</h3>
+<p>Revisit unit quizzes, revision questions and case studies before progressing to Year 2.</p>
+<a href="#trimester1">Review Units</a>
+</div>
+</div>
 </section>
 
-<a class="back" href="index.html">← Back to Academy</a>
+<section>
+<h2>Year 1 Completion Checklist</h2>
+<p>Use this checklist to monitor your learning progress. It is saved only while this page remains open and is not connected to a student account.</p>
+<div id="checklist">
+<label><input type="checkbox"> Complete Trimester 1 units</label><br>
+<label><input type="checkbox"> Complete Trimester 2 units</label><br>
+<label><input type="checkbox"> Complete Trimester 3 units</label><br>
+<label><input type="checkbox"> Attempt all unit examinations</label><br>
+<label><input type="checkbox"> Review references and further reading</label><br>
+<label><input type="checkbox"> Prepare for Year 1 examinations</label>
+</div>
+</section>
+
 </main>
-<footer>XENOVA ACADEMY | Nursing Department</footer>
+
+<footer>
+<strong>XENOVA ACADEMY</strong>
+<p>Learn • Innovate • Excel</p>
+<p>Nursing Year 1 Learning Programme</p>
+<a href="index.html" style="color:white">Return to Home</a>
+</footer>
 </body>
 </html>
